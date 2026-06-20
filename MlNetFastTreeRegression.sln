@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{0EA649EC-8594-4E66-B3D3-A9E598179737}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MlNet.FastTree.Regression", "src\MlNet.FastTree.Regression\MlNet.FastTree.Regression.csproj", "{81B6BECE-8C9A-4C3D-9EC1-09B0AC1C801F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{9C4EBDC1-9BFD-4772-A31B-FA28A961D33E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MlNet.FastTree.Regression.Tests", "tests\MlNet.FastTree.Regression.Tests\MlNet.FastTree.Regression.Tests.csproj", "{5A0A30FA-AF20-43B0-9896-1118D2915115}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81B6BECE-8C9A-4C3D-9EC1-09B0AC1C801F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81B6BECE-8C9A-4C3D-9EC1-09B0AC1C801F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81B6BECE-8C9A-4C3D-9EC1-09B0AC1C801F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81B6BECE-8C9A-4C3D-9EC1-09B0AC1C801F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A0A30FA-AF20-43B0-9896-1118D2915115}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A0A30FA-AF20-43B0-9896-1118D2915115}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A0A30FA-AF20-43B0-9896-1118D2915115}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A0A30FA-AF20-43B0-9896-1118D2915115}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{81B6BECE-8C9A-4C3D-9EC1-09B0AC1C801F} = {0EA649EC-8594-4E66-B3D3-A9E598179737}
+		{5A0A30FA-AF20-43B0-9896-1118D2915115} = {9C4EBDC1-9BFD-4772-A31B-FA28A961D33E}
+	EndGlobalSection
+EndGlobal

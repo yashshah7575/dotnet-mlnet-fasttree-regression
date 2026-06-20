@@ -1,0 +1,30 @@
+# Build output
+bin/
+obj/
+out/
+publish/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+
+# IDE / tooling
+.vs/
+.vscode/
+.idea/
+*.DS_Store
+
+# Test / coverage
+[Tt]est[Rr]esult*/
+coverage*.json
+coverage*.xml
+*.trx
+
+# Trained model artifacts (regenerate by running the app)
+*.zip
+models/
+
+# Local data overrides (the small committed sample under data/ is intentional)
+*.local.csv
